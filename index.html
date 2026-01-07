@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HOME PAGE</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #f4f7fb;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      position: relative;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    /* BLURRED BACKGROUND IMAGE */
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/053bbc8c-f68a-4a6f-ac1e-73adfc595e01/O.B.+Montessori+Center+Grade+School+Primary");
+      background-size: cover;
+      background-position: center;
+      filter: blur(6px);
+      transform: scale(1.1);
+      z-index: -1;
+    }
+
+    .section-title {
+      color: #0d6efd;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">OBMC 🦋</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="page2.html">Courses Offer</a></li>
+        <li class="nav-item"><a class="nav-link" href="page3.html">Enroll Now</a></li>
+        <li class="nav-item"><a class="nav-link" href="page4.html">Contact Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="page5.html">About the Group</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1 class="fw-bold">Educating Future Leaders</h1>
+  <p class="lead">Operation Brotherhood Montessori Center</p>
+  <a href="page2.html" class="btn btn-light btn-lg mt-3">View Courses</a>
+</section>
+
+<!-- ABOUT -->
+<div class="container my-5">
+  <h2 class="section-title text-center mb-3">About OBMC</h2>
+  <p class="text-center">
+    Operation Brotherhood Montessori Center (OBMC) is a co-educational school
+    offering quality Montessori-based education from Casa to Senior High School.
+  </p>
+</div>
+
+<!-- FEATURES -->
+<div class="container my-5">
+  <div class="row g-4 text-center">
+
+    <div class="col-md-4">
+      <div class="card shadow h-100">
+        <div class="card-body">
+          <h5>📘 Montessori Method</h5>
+          <p>Encourages independence, creativity, and responsibility.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow h-100">
+        <div class="card-body">
+          <h5>🏫 Complete Levels</h5>
+          <p>Education from early childhood to senior high school.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow h-100">
+        <div class="card-body">
+          <h5>🌱 Holistic Growth</h5>
+          <p>Focus on academic, emotional, and social development.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- WHY CHOOSE -->
+<div class="container my-5">
+  <div class="row align-items-center">
+    <div class="col-md-6">
+      <img 
+        src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/42cc9679-9656-4904-b843-0554ac012475/O.B.+Montessori+Center+Angeles+Campus" 
+        class="img-fluid rounded shadow"
+        alt="OBMC Campus">
+    </div>
+    <div class="col-md-6">
+      <h4 class="section-title">Why Choose OBMC?</h4>
+      <p>
+        OBMC provides a safe learning environment, trained teachers,
+        and values-based education that prepares students for life.
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-primary text-white text-center p-3 mt-5">
+  © 2026 Operation Brotherhood Montessori Center
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
